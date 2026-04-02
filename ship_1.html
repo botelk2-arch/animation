@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Untitled Document</title>
+<style>
+    body {
+        background: whitesmoke;
+    } #page {
+        width: 1024px;
+        height: 1228px;
+        background: white;
+        border: 1px solid darkgray;
+        box-shadow: 2px 3px 6px darkgray;
+        margin: 24px auto;
+	} h1 {
+		font: 48pt/1.4em cursive;
+		text-align: center;
+	} p {
+		width: 80%;
+		margin: 0 auto;
+		font: 18pt/1.4em sans-serif;
+    } button {
+        width: 50px;
+        height: 50px;
+		position: relative;
+		left: 20px;
+		margin-top: 36px;
+        border-radius: 50%;
+        background: lightblue;
+        border: 1px solid darkgray;
+        display: block;
+    } #ship {
+        width: 150px;
+		position: relative;
+		left: 0;
+		animation-name: landho;
+		animation-duration: 10s;
+		animation-fill-mode: forwards;
+		animation-play-state: paused;
+	} @keyframes landho {
+		0% {left: 0;}
+		100% {left: 120vw;}
+	}
+</style>
+</head>
+
+<body>
+    <div id="page">
+		<h1>Straight of Hormuz</h1>
+		<p>Current news channels report that the Straight of Hormuz is now open and ships can pass freely. (Click the Go! button to animate the ship.)</p>
+        <button onClick="document.getElementById('ship').style.animationPlayState='running';">Go!</button>
+        <img id="ship" src="ship.png" />
+    </div>
+</body>
+</html>
